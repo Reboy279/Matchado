@@ -1,2 +1,2 @@
-# Matchado
+# Zirk Store
 Demo Dating App
